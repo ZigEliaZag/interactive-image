@@ -1,1 +1,1 @@
-# Interactive image gallary
+# Interaktiv bildgalleri
